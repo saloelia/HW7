@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "default_game_types": ["even_odd"],
+  "strategy": {
+    "type": "smart",
+    "pattern_detection": true,
+    "history_weight": 0.7,
+    "random_weight": 0.3
+  },
+  "timeouts": {
+    "response_timeout_sec": 25
+  }
+}

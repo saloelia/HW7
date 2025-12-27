@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "league_id": "league_2025_even_odd",
+  "display_name": "Even/Odd League 2025",
+  "game_type": "even_odd",
+  "status": "PENDING",
+  "scoring": {
+    "win_points": 3,
+    "draw_points": 1,
+    "loss_points": 0,
+    "technical_loss_points": 0,
+    "tiebreakers": ["head_to_head", "wins", "points"]
+  },
+  "schedule": {
+    "format": "round_robin",
+    "rounds_per_match": 1,
+    "matches_per_round": 2
+  },
+  "participants": {
+    "min_players": 2,
+    "max_players": 10000,
+    "min_referees": 1,
+    "max_referees": 100
+  }
+}

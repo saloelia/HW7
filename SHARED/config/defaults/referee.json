@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "default_game_types": ["even_odd"],
+  "max_concurrent_matches": 2,
+  "timeouts": {
+    "player_response_timeout_sec": 30,
+    "game_join_timeout_sec": 5
+  },
+  "retry_policy": {
+    "max_retries": 3,
+    "backoff_strategy": "exponential"
+  }
+}

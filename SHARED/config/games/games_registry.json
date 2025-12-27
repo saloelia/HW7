@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "games": [
+    {
+      "game_type": "even_odd",
+      "display_name": "Even/Odd Game",
+      "rules_module": "even_odd_rules",
+      "max_round_time_sec": 60,
+      "min_players": 2,
+      "max_players": 2,
+      "description": "Players choose even or odd, a number is drawn, and the player who guessed the correct parity wins."
+    }
+  ]
+}

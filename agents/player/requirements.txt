@@ -1,0 +1,3 @@
+# Player Agent Dependencies
+# No external dependencies required - uses Python standard library
+# Optional: aiohttp for async HTTP if needed in future
